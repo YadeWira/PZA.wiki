@@ -79,6 +79,6 @@ CI runs each generator's `--check` where it has one.
 - `test_pza1` and `tools/pza1_vm.py`: the zpaq-std codec's stream, and its
   PCOMP run in PJA's ZPAQL virtual machine.
 - vendor/ppa's recipe golden vectors.
-- the SHA-256 of every `.pza`, compared across the six platforms.
+- the SHA-256 of every `.pza`, compared across the five platforms CI runs on.
 
 [[FreePascal pitfalls|FreePascal-pitfalls]] lists the traps found along the way.

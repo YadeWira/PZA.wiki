@@ -36,7 +36,7 @@ does it for a program), and reads names in UTF-16, so any character works.
 |---|---|
 | `-o PATH` | output name with one input; a directory if it exists or ends in `/` |
 | `--output-dir=DIR` | output directory |
-| `-f`, `--force` | replace an existing output (only with something that verified) |
+| `-f`, `--force` | replace an existing output (only with something that verified); never an input, also under another name (a link) |
 | `-th N`, `--threads=N` | threads; by default the processors, up to 8 (see below) |
 | `--fast` | `a`: zpaq `-m4`'s model instead of `-m5`'s |
 | `--best` | `a`: `-m5`'s model in 64 MiB blocks instead of 16 MiB |

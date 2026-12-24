@@ -26,5 +26,5 @@
 | `tests/samples`, `tests/zpaq` | the samples (made from scratch), libzpaq's golden blocks |
 | `vendor/ppa` | PPA 0.7.3's deflate engine, copied as it is (`VENDOR.md`) |
 | `vendor/pja` | PJA's ZPAQL compiler, pinned |
-| `.github/` | CI on six platforms (`test.sh`), the issue form |
+| `.github/` | CI on five platforms (`test.sh`; macOS by hand), the issue form |
 | `doc/` | `CLI.md`, the command's manual |

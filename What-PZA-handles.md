@@ -54,4 +54,4 @@ what `pza a` does with it.
 Each stream is rebuilt from its recipe before it is taken, `pza a` decodes
 its own output before writing, and `pza x` checks the size and the BLAKE3
 hash. CI runs the samples (made from scratch by `scripts/mksamples.py`)
-and vendor/ppa's 85 golden streams on six platforms.
+and vendor/ppa's 85 golden streams on five platforms.

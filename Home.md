@@ -4,8 +4,8 @@
 loss: the compression inside **zip** archives (and jar, apk, cbz, docx,
 odt, epub, kra...), **gzip** files and bare **zlib** streams. On 75 test files it gives 38% of the zip family's size, 27% of the gzip set's and 51% of a C sources `.tar.gz`, and
 `pza x` gives back the original **byte for byte**. It is written in
-FreePascal, with a small C part and no libraries, and runs on Linux, macOS
-and Windows. PZA is the successor of packZIP: a new codec and format of
+FreePascal, with a small C part and no libraries, and runs on Linux and
+Windows (macOS: in theory, not tested). PZA is the successor of packZIP: a new codec and format of
 its own, not compatible with packZIP's `.pz` files.
 
 ```sh
@@ -31,6 +31,11 @@ PZA belongs to a family of recompressors that share that rule.
 | [POA](https://github.com/YadeWira/POA) | Ogg (Vorbis, Opus, FLAC, Speex, Theora) | (new) |
 | [PDA](https://github.com/YadeWira/PDA) | documents (PDF, Office, OpenDocument, EPUB, CHM, ...) | (new) |
 | **PZA** | deflate streams: zip, gzip, zlib | packZIP |
+| [PEA](https://github.com/YadeWira/PEA) | executables (PE, ELF, Mach-O), UPX-packed or not | (new) |
+
+| Cousin | What it does | Why a cousin |
+|---|---|---|
+| [PLZO](https://github.com/YadeWira/plzo) | LZO: a compressor (LZO1X) and a recompressor of LZO streams (lzop, kernels and initramfs, squashfs, ...) | a clean-room LZO, byte for byte with LZO 2.10; not a pack* successor |
 
 ## Pages
 

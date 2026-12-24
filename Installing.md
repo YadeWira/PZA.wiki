@@ -14,15 +14,16 @@ Put `build/pza` somewhere on your `PATH`; there is nothing else to install.
 ## The releases
 
 Each release will carry, as the rest of the family does, the `pza` command
-for the six platforms CI builds and tests on (see [[Platforms]]), each
-built on its own platform:
+for the five platforms CI builds and tests on (see [[Platforms]]), each
+built on its own platform; macOS support is theoretical, not tested, and a
+release may come without its files:
 
 | platform | archive | notes |
 |---|---|---|
 | Linux x86-64 | `pza-VERSION-linux-x86_64.tar.gz` | glibc 2.34 or later |
 | Linux x86 (32-bit) | `pza-VERSION-linux-x86.tar.gz` | glibc 2.34 or later |
 | Linux arm64 | `pza-VERSION-linux-arm64.tar.gz` | glibc 2.34 or later |
-| macOS arm64 (Apple silicon) | `pza-VERSION-macos-arm64.tar.gz` | not signed, see below |
+| macOS arm64 (Apple silicon) | `pza-VERSION-macos-arm64.tar.gz` | theoretical support, may be missing; not signed, see below |
 | Windows x64 | `pza-VERSION-windows-x64.zip` | |
 | Windows x86 (32-bit) | `pza-VERSION-windows-x86.zip` | |
 

@@ -13,8 +13,9 @@ bits again when extracting: on the test sets, 56 zip files came out at
 38% of their size and a `.tar.gz` of C sources at 51% ([[Benchmarks]]).
 
 **Can I open a `.pza` made on another computer?**
-Yes. The `.pza` is the same bytes on Linux, macOS and Windows, 32 or 64
-bits, with any number of threads; CI compares them on all six platforms.
+Yes. The `.pza` is the same bytes on Linux and Windows, 32 or 64 bits, with
+any number of threads; CI compares them on five platforms (macOS: in
+theory, not tested).
 
 **What if a file has no deflate stream, or one PZA cannot rebuild?**
 It still goes through: every byte PZA does not take as a stream goes
@@ -62,5 +63,5 @@ and prints a link that opens the issue filled in
 No. Use a tool made for that.
 
 **macOS says the program cannot be opened.**
-The binaries are not signed: run `xattr -d com.apple.quarantine pza` once
+macOS support is theoretical, not tested. The binaries are not signed: run `xattr -d com.apple.quarantine pza` once
 ([[Installing]]).

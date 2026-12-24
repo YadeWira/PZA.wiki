@@ -53,7 +53,7 @@ damage:
   cut and flip `.pza` payloads at every kind of place, and 1,241 truncated
   and damaged containers went through `pza info` without a bug exit.
 - **The same bytes everywhere**: CI compares every sample's `.pza` across
-  six platforms.
+  five platforms.
 
 ## What it does not do
 
