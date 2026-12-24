@@ -41,8 +41,8 @@ so a cross compiler works the same: `CC=x86_64-w64-mingw32-gcc`,
 
 ## The zpaq-std plugin
 
-`pas/plugin/build.sh DIR` builds `pza.so` (and, with the MinGW-w64 cross
-compilers, `pza.dll` and `pza32.dll`). Its ZPAQL decoder is generated:
+`pas/plugin/build.sh DIR` builds `pza.so` (on Windows, or with `FPC` and
+`CC` set to cross compilers, `pza.dll` or `pza32.dll`). Its ZPAQL decoder is generated:
 `tools/gen_pzadec.py` compiles `pas/plugin/zpaql/pzadec.zl` and
 vendor/ppa's `deflate.zl` with PJA's pinned compiler (vendor/pja) into
 `pas/plugin/pza1zpaql.inc`; `--check` fails when the file is not what its

@@ -39,7 +39,7 @@ PZA belongs to a family of recompressors that share that rule.
 
 ## Pages
 
-- [[Installing]]: building it, and the release binaries to come
+- [[Installing]]: the release binaries, or from source
 - [[Using pza|Using-pza]]: commands, switches, levels, threads
 - [[What PZA handles|What-PZA-handles]]: which containers and which encoders' streams, and what goes as bytes
 - [[Benchmarks]]: size and speed against precomp, packZIP, general-purpose compressors and archivers
@@ -62,6 +62,6 @@ and [pzacodec.pas](https://github.com/YadeWira/PZA/blob/main/pas/pzacodec.pas),
 and the deflate recipes in
 [vendor/ppa/PREFLATE.md](https://github.com/YadeWira/PZA/blob/main/vendor/ppa/PREFLATE.md).
 
-The format is not frozen yet: it may change until a 0.9.x freezes it (and
-then a `doc/STABILITY.md` says what is fixed), and what a release publishes
-keeps opening in every later one.
+The format is not frozen yet: it may change until a 0.9.x freezes it, and what
+a release wrote keeps opening in every later one
+([doc/STABILITY.md](https://github.com/YadeWira/PZA/blob/main/doc/STABILITY.md)).

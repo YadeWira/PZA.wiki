@@ -7,10 +7,11 @@ treatment, and any zpaq can still extract the archive.
 
 ## Installing
 
-`pas/plugin/build.sh DIR` builds `pza.so` (and, with the MinGW-w64 cross
-compilers, `pza.dll`, `pza32.dll`). Put it in the `codecs/` folder next to
-zpaq-std's binary. The releases will carry it for each platform. zpaq-std
-does not ship it yet, so it is named by hand:
+Take `pza-VERSION-zpaqstd-PLATFORM` from the
+[latest release](https://github.com/YadeWira/PZA/releases/latest) and put its
+`codecs/pza.so` (`pza.dll` on Windows x64, `pza32.dll` for a 32-bit zpaq-std)
+in the `codecs/` folder next to zpaq-std's binary; `pas/plugin/build.sh DIR`
+builds it from source. zpaq-std does not ship it yet, so it is named by hand:
 
 ```sh
 zpaq-std a site.zpaq site/ -sae:pza:pza1 -m5     # use pza1 where it pays

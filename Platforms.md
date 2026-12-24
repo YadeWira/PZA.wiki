@@ -6,8 +6,8 @@
 | Linux | AArch64 | built and tested in CI; `.pza` byte-identical to x86-64's |
 | Linux | x86 (32-bit) | built and tested in CI; `.pza` byte-identical to x86-64's |
 | macOS | arm64 (Apple silicon) | theoretical support: not tested, see below |
-| Windows | x86-64 | built and tested in CI (MinGW-w64 gcc for the C part) |
-| Windows | x86 | built and tested in CI |
+| Windows | x86-64 | built and tested in CI (MinGW-w64 gcc for the C part); checked on Windows 10 |
+| Windows | x86 | built and tested in CI; checked on Windows XP SP3 |
 
 On Linux and Windows CI (`.github/test.sh`) builds the command and the unit
 tests, checks the model against libzpaq's blocks, runs the command line's
@@ -25,6 +25,8 @@ The C part (vendor/ppa's deflate engine and the model's mixer loops) is
 built with each platform's compiler: gcc, `gcc -m32`, MinGW-w64 gcc and
 clang; CI builds it with clang too where gcc is the default.
 
-Not yet: the releases (see [[Installing]]), static ARM builds for
-Android, and checks in the Windows 7 / XP virtual machines, which the
-family does before each release.
+Before 0.1.0, the files the release workflow builds were run in virtual
+machines too: Windows XP SP3 (the x86 command: the selftest, the same
+`.pza` bytes as Linux's, and no input overwritten) and Windows 10 (both
+commands, and both plugins in zpaq-std). Not yet: static ARM builds for
+Android.
