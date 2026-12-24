@@ -23,8 +23,8 @@ rounds. `-dPPA_FAST` turns them off in vendor/ppa's inner loops; its
 golden vectors hold both builds to the same bytes.
 
 The C part is small and never dominates: vendor/ppa's zlib, miniz,
-libdeflate and zopfli choices (the encoders a recipe may name), and the
-model's mixer, written in C only so that the compiler vectorizes it (the
+libdeflate, zlib-ng and zopfli choices (the encoders a recipe may name),
+and the model's mixer, written in C only so that the compiler vectorizes it (the
 same results as the Pascal it replaces, bit for bit). It calls no library,
 so a cross compiler works the same: `CC=x86_64-w64-mingw32-gcc`,
 `CC=i686-w64-mingw32-gcc`, `CC="gcc -m32"`, `CC="clang -m32"`.

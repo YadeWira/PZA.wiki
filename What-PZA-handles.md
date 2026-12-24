@@ -17,7 +17,7 @@ The recipes are PPA's (vendor/ppa, `PREFLATE.md`), tried in this order:
 | kind | what it says | streams of |
 |---|---|---|
 | 0 | zlib's parameters: level, strategy, window, memLevel | zlib at any setting (Python, Java, most zip and gzip tools) |
-| 2 | a known encoder and its level | miniz, libdeflate, zopfli (streams up to 64 KiB) |
+| 2 | a known encoder and its level | miniz, libdeflate, zlib-ng (Fedora's zlib, python-zlib-ng), zopfli (streams up to 64 KiB) |
 | 1 | zlib's parameters and its flow: the flushes and changes along the stream | zlib driven with flushes |
 | 3 | a predictor and its corrections | any other encoder (7-Zip, Info-ZIP, PKZIP, .NET, ...) |
 
@@ -54,4 +54,4 @@ what `pza a` does with it.
 Each stream is rebuilt from its recipe before it is taken, `pza a` decodes
 its own output before writing, and `pza x` checks the size and the BLAKE3
 hash. CI runs the samples (made from scratch by `scripts/mksamples.py`)
-and vendor/ppa's 85 golden streams on five platforms.
+and vendor/ppa's 98 golden streams on five platforms.

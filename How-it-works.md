@@ -14,7 +14,7 @@ writes the very same deflate bits again when extracting.
    and asks vendor/ppa's engine (PPA's own preflate) for a *recipe*: what
    it takes, beside the inflated bytes, to write that stream again bit for
    bit. Kind 0 is zlib's parameters (level, strategy, window, memLevel: a
-   few bytes); others name another encoder (miniz, libdeflate, zopfli),
+   few bytes); others name another encoder (miniz, libdeflate, zlib-ng, zopfli),
    zlib's flushes along the stream, or a predictor and its corrections for
    any other encoder. The recipe is used at once: a stream becomes a
    segment only if rebuilding it gives the original bits. A container read

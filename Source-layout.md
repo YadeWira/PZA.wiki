@@ -24,7 +24,7 @@
 | `tools/` | the generators (`gen_*.py`) and `pza1_vm.py` |
 | `scripts/` | `mksamples.py` (the samples), `fpc-i386.sh` (a 32-bit FPC for CI) |
 | `tests/samples`, `tests/zpaq` | the samples (made from scratch), libzpaq's golden blocks |
-| `vendor/ppa` | PPA 0.7.3's deflate engine, copied as it is (`VENDOR.md`) |
+| `vendor/ppa` | PPA 0.9.3's deflate engine, copied as it is (`VENDOR.md`) |
 | `vendor/pja` | PJA's ZPAQL compiler, pinned |
 | `.github/` | CI on five platforms (`test.sh`; macOS by hand), the issue form |
 | `doc/` | `CLI.md`, the command's manual |
