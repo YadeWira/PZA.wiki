@@ -64,7 +64,7 @@ uses at `-m4` and `-m5`:
 |---|---|---|---|---|
 | `--fast` | `-m4` | 16 MiB | about 3 times the default | a few percent larger |
 | default | `-m5` | 16 MiB | | |
-| `--best` | `-m5` | 64 MiB | slower above 16 MiB: fewer blocks to share among threads | about 3% smaller above 16 MiB; the same `.pza` below |
+| `--best` | `-m5` | 64 MiB | slower above 16 MiB: fewer blocks to share among threads | about 3% smaller above 16 MiB; the same `.pza` below, but for old PKZIP zips (about 0.1% smaller) and, in the next release, files with PNG images |
 
 `x` reads all three; it does not need to be told which one wrote a file.
 

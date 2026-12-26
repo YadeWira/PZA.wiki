@@ -19,6 +19,9 @@ writes the very same deflate bits again when extracting.
    any other encoder. The recipe is used at once: a stream becomes a
    segment only if rebuilding it gives the original bits. A container read
    wrong costs ratio, never bytes.
+   In the next release, the JPEG and PNG images among those bytes are then
+   taken out, each through its own codec (PJA's or PPA's), when it comes
+   back exactly and smaller ([[What PZA handles|What-PZA-handles]]).
 3. **Model and code.** The raw bytes and the streams' contents go, one
    after the other, through `pzazpaq`: libzpaq's context-mixing model
    (zpaq-std's `-m5`, or `-m4` with `--fast`), ported to FreePascal and

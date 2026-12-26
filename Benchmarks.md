@@ -44,7 +44,7 @@ under a load of about 55 (so only roughly):
 PZA is the smallest on the zip family and on the source tarball, and
 never larger than packZIP (smaller on 59 of the 75 files). precomp is smaller on the
 gzip set and on the archives that hold JPEG, PNG or other archives
-(it opens what is inside; PZA does not yet), 28 files against PZA's 40.
+(it opens what is inside; the PZA measured here, 0.1.0, does not), 28 files against PZA's 40.
 PZA is by far the slowest: its model is zpaq `-m5`'s, it searches each
 stream's recipe, and it decodes its own output before writing.
 
@@ -62,7 +62,9 @@ Per file, the largest:
 
 precomp wins where the archive holds JPEG, PNG, PDF or other archives: it
 opens them (packJPG and its own PNG and PDF handling, ten levels deep),
-and PZA does not yet. PZA wins where the data are the deflate streams'
+and 0.1.0 does not. The next release opens the JPEG and PNG images
+([[What PZA handles|What-PZA-handles]]), not the PDFs nor the archives;
+these tables have not been measured again with it. PZA wins where the data are the deflate streams'
 own contents, or no stream at all: its model is stronger than LZMA2.
 
 ## Against archivers

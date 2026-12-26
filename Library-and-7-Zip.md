@@ -36,7 +36,8 @@ streams (PNG, PDF) or streams of more than 256 MiB.
 ## As a C library
 
 `pza.h`: `pza_compress` and `pza_decompress` turn a file in memory into a
-`.pza` and back; `pza_filter_encode` and `pza_filter_decode` are the filter
+`.pza` and back (in the next release with the images inside too, as the
+command does); `pza_filter_encode` and `pza_filter_decode` are the filter
 over a stream given by callbacks. The interface has the shape of the rest
 of the family's. The functions, the errors, the filter's format and its
 limits are in

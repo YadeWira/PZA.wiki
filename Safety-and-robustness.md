@@ -44,7 +44,9 @@ damage:
 - **Memory bounded** (since 0.2.1): `pza a` opens at most 256 MiB plus 16
   times the file's size of what its streams hold, 2 GiB at most; the rest
   stays as it is. `pza x` and `pza t` refuse a `.pza` that holds more, and
-  one whose zpaq model PZA does not write
+  one whose zpaq model PZA does not write. The next release, which opens
+  the images inside, limits their pixels in the same way, checked before
+  any is decoded
   ([doc/CLI.md](https://github.com/YadeWira/PZA/blob/main/doc/CLI.md)).
 - **Verify before writing**: `pza a` decodes its own result and compares
   it with the input (`--no-verify` skips it).

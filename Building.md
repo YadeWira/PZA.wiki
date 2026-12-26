@@ -11,7 +11,8 @@ sh .github/test.sh          # what CI runs: every test below
 
 `build.sh` builds the C part first (`pas/build_c.sh`: vendor/ppa's deflate
 engine and `pas/pzazpaqc.c`, the model's mixer loops), checks with `nm`
-that the objects call no library, then the command with `-O3 -dPPA_FAST`, and the tests with `-O1` and every check on. It takes the
+that the objects call no library (the next release adds
+`pas/build_imgc.sh`, the C part of the image codecs), then the command with `-O3 -dPPA_FAST`, and the tests with `-O1` and every check on. It takes the
 commit from git for `pza --version` (or `PZA_COMMIT`).
 
 Every unit demands range and overflow checks (`{$R+}`, `{$Q+}`); a unit
@@ -19,7 +20,8 @@ compiled without them stops the build. Two places turn them off, on
 purpose and in every build: the model (`pzazpaq`), whose arithmetic wraps
 at 32 bits by the ZPAQ specification and whose every table index is masked
 or bounded by the model's header, checked when it is read; and BLAKE3's
-rounds. `-dPPA_FAST` turns them off in vendor/ppa's inner loops; its
+rounds. `-dPPA_FAST` turns them off in vendor/ppa's inner loops (and, in the next release, `-dPJA_FAST` in
+vendor/pja's); its
 golden vectors hold both builds to the same bytes.
 
 The C part is small and never dominates: vendor/ppa's zlib, miniz,

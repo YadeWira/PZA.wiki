@@ -50,9 +50,15 @@ the quicker choice; [[Benchmarks]] has the times.
 No. PZA is packZIP's successor, with a codec and format of its own.
 
 **Does it take a zip inside a zip, or a PNG inside a zip?**
-Not yet: an inner file is coded as the bytes its stream holds. Handing a
-JPEG to PJA or a PNG to PPA, and opening an inner archive, is planned (the
-format keeps room for it).
+Images, from the next release on: a JPEG or a PNG inside goes through PJA's
+or PPA's codec ([[What PZA handles|What-PZA-handles]]). 0.2.1 codes them as
+the bytes their stream holds. An archive inside an archive is not opened
+yet: it is coded that way too.
+
+**Will 0.2.1 open what the next release writes?**
+Only the files with no image taken. The others it refuses, saying they are
+a later PZA's; nothing is written. The next release opens every earlier
+`.pza`.
 
 **Something went wrong. How do I report it?**
 `pza report FILE -o report.txt` writes a report without file contents
