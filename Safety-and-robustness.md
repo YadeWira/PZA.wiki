@@ -41,6 +41,11 @@ damage:
 - **A stored size and BLAKE3-128**, checked by `pza x` and `pza t` before
   anything is written; a declared size above `--max-output` (256 MB by
   default) is refused before decoding.
+- **Memory bounded** (since 0.2.1): `pza a` opens at most 256 MiB plus 16
+  times the file's size of what its streams hold, 2 GiB at most; the rest
+  stays as it is. `pza x` and `pza t` refuse a `.pza` that holds more, and
+  one whose zpaq model PZA does not write
+  ([doc/CLI.md](https://github.com/YadeWira/PZA/blob/main/doc/CLI.md)).
 - **Verify before writing**: `pza a` decodes its own result and compares
   it with the input (`--no-verify` skips it).
 - **Each stream rebuilt before it is taken**: a recipe that does not give

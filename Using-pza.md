@@ -41,7 +41,7 @@ does it for a program), and reads names in UTF-16, so any character works.
 | `--fast` | `a`: zpaq `-m4`'s model instead of `-m5`'s |
 | `--best` | `a`: `-m5`'s model in 64 MiB blocks instead of 16 MiB |
 | `--no-verify` | `a`: skip decompressing the result before writing |
-| `--max-output=SIZE` | `x`, `t`: refuse an original declared above SIZE (`256M` by default; `0` = no limit) |
+| `--max-output=SIZE` | `x`, `t`: refuse an original declared above SIZE (`256M` by default; `0` = no limit, also on what its streams hold, which a few `.pza` of 0.1.0 and 0.2.0 need) |
 | `--keep-corrupt` | `x`: keep an output that does not verify as `NAME.corrupt` |
 | `-n`, `--dry-run` | do everything but write |
 | `--no-sync` | `a`, `x`: do not wait for each output to reach the disk before it takes its name |
