@@ -46,7 +46,7 @@ PZA belongs to a family of recompressors that share that rule.
 - [[Safety and robustness|Safety-and-robustness]]: damage, full disks, links and kills, measured against the others
 - [[Reporting bugs|Reporting-bugs]]: `pza report`, and what it does and does not contain
 - [[The zpaq-std plugin|The-zpaq-std-plugin]]: PZA inside zpaq archives
-- [[Library and 7-Zip|Library-and-7-Zip]]: libpza and the 7-Zip codec (planned)
+- [[Library and 7-Zip|Library-and-7-Zip]]: libpza, a C library and 7-Zip codec
 - [[Platforms]]: what is built and tested where
 - [[Building]]: from source, and running the tests
 - [[Source layout|Source-layout]] and [[FreePascal pitfalls|FreePascal-pitfalls]]: for contributors

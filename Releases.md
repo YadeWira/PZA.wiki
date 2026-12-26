@@ -5,4 +5,5 @@ keeps opening in every later one ([doc/STABILITY.md](https://github.com/YadeWira
 
 | version | date | what changed |
 |---|---|---|
+| [0.2.0](https://github.com/YadeWira/PZA/releases/tag/v0.2.0) | 2026-12-26 | libpza: a C library that is also a plugin for 7-Zip and 7-Zip-zstd (method `PZA1`); pza1's plugin holds at most 256 MiB of what a file holds (0.1.0's could take gigabytes of memory on a small file made of zeros), gives zpaq-std each file's weight and the codecs for what it does not take, and has a source tarball zpaq-std can vendor; formats unchanged |
 | [0.1.0](https://github.com/YadeWira/PZA/releases/tag/v0.1.0) | 2026-12-24 | the first release: gzip, zip and zlib streams kept as recipes and their bytes (zlib, miniz, libdeflate, zlib-ng and zopfli recognized, any other encoder through a predictor); the model, libzpaq's `-m5` ported (`--fast`: `-m4`, `--best`: 64 MiB blocks); large files in 16 MiB blocks on several threads; zpaq-std's codec `pza1`; `.pza` format 1, codec version 1 |

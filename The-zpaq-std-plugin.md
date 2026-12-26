@@ -11,7 +11,8 @@ Take `pza-VERSION-zpaqstd-PLATFORM` from the
 [latest release](https://github.com/YadeWira/PZA/releases/latest) and put its
 `codecs/pza.so` (`pza.dll` on Windows x64, `pza32.dll` for a 32-bit zpaq-std)
 in the `codecs/` folder next to zpaq-std's binary; `pas/plugin/build.sh DIR`
-builds it from source. zpaq-std does not ship it yet, so it is named by hand:
+builds it from source (`pza-vVERSION-zpaqstd.tar.gz` has only the sources
+it needs). zpaq-std does not ship it yet, so it is named by hand:
 
 ```sh
 zpaq-std a site.zpaq site/ -sae:pza:pza1 -m5     # use pza1 where it pays
@@ -36,6 +37,9 @@ zpaq-std a test.zpaq site/ -sat:pza:pza1 -m5     # the same, and check each bloc
   some settings, Info-ZIP, 7-Zip, PKZIP: recipe kinds 1 to 3) stay as raw
   bytes in pza1: their recipes need PPA's predictor, which has no ZPAQL
   yet. The `pza` command takes them all.
+- **How much it opens.** Up to 16 times the file + 1 MiB, and 256 MiB in
+  all; what passes that stays as raw bytes and is never held in memory
+  (since 0.2.0). A call takes about 4 to 7 times what the file holds.
 - **Frozen.** The name goes with its stream and its decoder: a new stream
   or a new decoder will be a new codec name, and pza1 stays to read.
   `tools/gen_pzadec.py --check` (CI) fails when `pza1zpaql.inc` is not what

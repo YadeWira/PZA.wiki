@@ -18,6 +18,9 @@ the command's manual (`CLI.md`) and what stays readable from one release to
 the next (`STABILITY.md`). Put `pza` somewhere on your `PATH`; there is
 nothing else to install, and `pza selftest` checks it.
 
+libpza, the C library and 7-Zip codec, is in `pza-VERSION-lib-PLATFORM`
+(see [[Library and 7-Zip|Library-and-7-Zip]]).
+
 The zpaq-std plugin is in archives of its own,
 `pza-VERSION-zpaqstd-PLATFORM` (see
 [[The zpaq-std plugin|The-zpaq-std-plugin]]), and `SHA256SUMS` covers them
